@@ -14,7 +14,7 @@
     "author": "",
     "license": "ISC",
     "dependencies": {
-        "pino": "^10.1.0"
+        "pino": "^10.3.0"
     },
     "devDependencies": {
         "turbo": "^2.6.0",
